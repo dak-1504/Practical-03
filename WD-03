@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Practical-03</title>
+</head>
+<body bgcolor="lavender">
+<h1>Dakshita Hedau(CS25017)</h1> 
+<h3>Welcome to My Webpage</h3> 
+<p>This is a <b>bold</b>, <i>italic</i>, and <u>underlined</u> text.</p>
+<h2>Image</h2>
+<img src="C:\Users\Amit\Desktop\Lily.jpeg" width="200" height="120">
+<h2>Ordered List</h2>
+<ol>
+    <li>One</li>
+    <li>Two</li>
+    <li>Three</li>
+</ol>
+<h2>Unordered List</h2>
+<ul>
+    <li>Maroon</li>
+    <li>Black</li>
+    <li>Pink</li>
+</ul>
+<h2>Description List</h2>
+<dl>
+    <dt>HTML</dt>
+    <dd>Used to create webpages</dd>
+    <dt>CSS</dt>
+    <dd>Used for styling</dd>
+</dl>
+<h2>Links</h2>
+<a href="https://www.google.com" target="_blank">Visit Google</a>
+</body>
+</html>
